@@ -13,9 +13,9 @@
    * to check for free IP addresses you can use ``` ping xxx.xxx.xxx.xxx``` if there is no response ```Destination Host Unreachable``` it is very likely that the address is free. The config file should look like this
    ```
 # uncomment the 3 below to manually setup ip address
-network.ip_address                           10.0.1.39     # the IP address
+network.ip_address                           10.17.88.39     # the IP address
 network.ip_mask                              255.255.255.0     # the ip mask
-network.ip_gateway                           10.0.1.1       # the gateway address
+network.ip_gateway                           10.17.88.254       # the gateway address
 #network.mac_override                         xx.xx.xx.xx.xx.xx  # override the mac address, only do this if you have a conflict
    ```
   * safely unmount and disconnect the USB (**must**)
